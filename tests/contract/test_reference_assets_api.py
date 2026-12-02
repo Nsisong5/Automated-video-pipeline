@@ -1,4 +1,6 @@
 import unittest
+from unittest.mock import patch, MagicMock
+from uuid import uuid4
 from fastapi.testclient import TestClient
 from api.main import app
 
@@ -90,7 +92,15 @@ class TestReferenceAssetsApi(unittest.TestCase):
         self.assertEqual(response.status_code, 400)
         self.assertIn("not supported yet", response.json()["detail"])
 
-    def test_title_and_channel_id_defaults(self):
+    @patch("api.dependencies.get_generation_port")
+    def test_title_and_channel_id_defaults(self, mock_get_gen):
+        mock_gen = MagicMock()
+        mock_gen.submit.return_value = uuid4()
+        from domain.entities import JobStatus
+        mock_gen.get_status.return_value = JobStatus.RUNNING
+        mock_gen.get_capabilities.return_value = []
+        mock_get_gen.return_value = mock_gen
+
         body = {
             "jobs": [{"job_id": "job_default_test", "prompt": "default check", "duration_seconds": 5}]
         }

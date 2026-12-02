@@ -1,0 +1,89 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "explorer",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent fictional adult explorer: athletic but realistically proportioned woman in her early 30s, short dark curly hair, rust-red weatherproof jacket, dark hiking trousers, compact olive backpack and a small headlamp. Same face, clothing and pack in every appearance.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "observatory",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "An abandoned stone observatory built into a forested mountain ridge, circular brass telescope room, moss-covered outer walls, narrow arched entrance and overgrown stone steps. Moody overcast daylight, consistent architecture.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "08_fictional_adventure_scene_01",
+      "prompt": "Wide cinematic shot of the explorer following a narrow forest trail toward the abandoned observatory on the ridge. Mist drifts between trees; the camera follows from behind at walking pace. End as she reaches the first moss-covered stone step and pauses before the arched entrance.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "explorer",
+        "observatory"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "08_fictional_adventure_scene_02",
+      "prompt": "Continue from the explorer paused at the entrance. She raises her headlamp and steps through the arch into the dim stone corridor. Camera follows smoothly behind her; preserve the same jacket, backpack and architecture. End as she reaches a heavy wooden inner door and places one hand on its iron handle.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "explorer",
+        "observatory"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "08_fictional_adventure_scene_03",
+      "prompt": "Continue from her hand on the handle. She slowly pushes the wooden door open, revealing the circular telescope room and a large brass telescope beneath a domed ceiling. Camera moves just behind her shoulder, revealing the room without changing her appearance. End with her standing in the doorway, looking toward the telescope.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "explorer",
+        "observatory"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "08_fictional_adventure_scene_04",
+      "prompt": "Hard cut to a close detail of the brass telescope and its worn adjustment wheels. A beam of soft daylight passes through the dome opening; dust motes drift in the air. The explorer's gloved hand gently turns one wheel. End with the telescope aligned toward the narrow opening in the dome.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "explorer",
+        "observatory"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "08_fictional_adventure_scene_05",
+      "prompt": "Hard cut to a wide view from behind the explorer inside the observatory. Through the dome opening, the clouds part to reveal a clear mountain valley and distant stars beginning to appear at twilight. She stands still beside the telescope. Slow, restrained camera pullback; end on a quiet reveal.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "explorer",
+        "observatory"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

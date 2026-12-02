@@ -4,7 +4,7 @@ from uuid import uuid4
 import json
 import os
 from infrastructure.compute.kaggle.adapter import KaggleComputeAdapter
-from application.ports import ComputeJobStatus
+from application.ports import ComputeJobStatus, ComputeWorkload
 
 class TestKaggleComputeAdapter(unittest.TestCase):
     def setUp(self):
@@ -46,6 +46,17 @@ class TestKaggleComputeAdapter(unittest.TestCase):
         
         # Verify error was logged
         self.assertTrue(any(f"[job_id={job_id}] KaggleComputeAdapter: No valid artifacts found" in call.args[0] for call in mock_logger.error.call_args_list))
+
+    @patch("infrastructure.compute.kaggle.adapter.notebook_control")
+    @patch("infrastructure.compute.kaggle.adapter.get_next_account")
+    def test_submit_passes_full_workload_with_reference_assets(self, mock_get_account, mock_notebook):
+        mock_get_account.return_value = {"username": "testuser"}
+        workload = ComputeWorkload(
+            jobs=[{"prompt": "test prompt", "duration_seconds": 5}],
+            reference_assets=[{"asset_id": "ref_1", "creation": {"method": "generate", "prompt": "ref prompt"}}]
+        )
+        self.adapter.submit(workload)
+        mock_notebook.push_job_request.assert_called_once_with("testuser", workload)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "shoreline",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A tropical mangrove shoreline with shallow tidal water, exposed muddy sediment, tangled mangrove roots, scattered young mangrove seedlings and a distant calm estuary. Natural humid atmosphere, consistent geography and realistic ecology.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "seedlings",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A small bundle of young mangrove seedlings with slender green leaves and compact root plugs, tied loosely with natural fiber. Consistent appearance, realistic plant proportions.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "15_environmental_documentary_scene_01",
+      "prompt": "Wide environmental documentary establishing shot of a degraded tropical mangrove shoreline at low tide. Exposed muddy sediment, sparse mangrove growth and a calm estuary are visible. Camera glides slowly along the shore, revealing the habitat. End with a small open patch of suitable mud in the foreground.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "shoreline"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "15_environmental_documentary_scene_02",
+      "prompt": "Continue from the open muddy patch. A conservation worker's hands place one young mangrove seedling into the mud and gently firm the sediment around its roots. Keep the same shoreline and tide conditions. Documentary close-medium framing, careful realistic action. End with the seedling standing upright in the foreground.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "shoreline",
+        "seedlings"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "15_environmental_documentary_scene_03",
+      "prompt": "Continue from the newly planted seedling. The camera slowly pulls back to reveal several young seedlings spaced along the same shoreline, with the original seedling still visible near the foreground. Gentle tidal water moves around the roots. End with the nearest seedling framed against the estuary.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "shoreline",
+        "seedlings"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "15_environmental_documentary_scene_04",
+      "prompt": "Hard cut to a later-season view of the same type of mangrove habitat. Young mangroves are visibly taller and denser, their roots helping hold the muddy shoreline; small fish move in the shallow water. Make the time jump clear through changed plant growth, not an instant transformation. End with the roots and shallow water in the foreground.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "shoreline"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "15_environmental_documentary_scene_05",
+      "prompt": "Hard cut to a wide golden-hour view of the restored mangrove edge. Healthy young mangroves line the water, birds move in the distant background and the estuary remains calm. Slow camera rise reveals the connected strip of habitat. Avoid implying instant restoration; present a plausible developing ecosystem. End on a hopeful, stable landscape view.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "shoreline"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

@@ -1,16 +1,9 @@
 # SESSION HANDOFF
 
 **Current Module:** Module 8 — Reference Assets & Extended Job Schema
-**Current Status:** Fully Completed (Chunks 0 through 6). All 58 regression tests passed successfully.
+**Current Status:** Fully Completed & Bug Fixed. All 59 regression tests passed successfully.
 
-### Summary of Completed Work (Module 8)
-- **Chunk 0:** Mapped requirements and reproduced initial payload failure.
-- **Chunk 1:** Implemented domain model extensions (`ReferenceAsset`, `ReferenceCreation`, `reference_asset_ids`, `client_job_id`) and validation rules.
-- **Chunk 2:** Implemented persistence serialization/deserialization with old-format backward compatibility.
-- **Chunk 3:** Updated ports (`ProviderCapabilities.REFERENCE_ASSETS`) and use cases (`CreateProduction`, `StartProduction`) with capability verification and upload restriction.
-- **Chunk 4:** Implemented generation adapter payload formatting (`reference_assets` and `jobs` keys, verbatim fields, absent optionals omitted) and golden test (`test_golden_appendix_a`).
-- **Chunk 5:** Implemented FastAPI validation schemas (`extra='forbid'`, `jobs`/`scenes` normalization) and contract tests.
-- **Chunk 6:** Executed full regression test suite (58/58 passed) and updated documentation/AI state.
-
-### Next Steps
-- Module 8 is complete. Ready for deployment or next instructions.
+### Summary of Completed Work (Module 8 & Hotfix)
+- **Chunks 0–6:** Full implementation of reference assets, domain invariants, persistence, application use cases, generation adapter formatting, and API validation.
+- **Bug Fix (`cin.md`):** Fixed `KaggleComputeAdapter.submit` passing `workload.jobs` instead of the full `ComputeWorkload` object, which caused `reference_assets` to be stripped when pushing jobs to Kaggle. Added regression unit test (`test_submit_passes_full_workload_with_reference_assets`).
+- **Test Results:** 59/59 tests passing successfully.

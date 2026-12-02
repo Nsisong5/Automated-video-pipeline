@@ -1,35 +1,75 @@
 {
-  "reference_assets": [],
+  "reference_assets": [
+    {
+      "asset_id": "data_object",
+      "creation": {
+        "method": "generate",
+        "prompt": "A clean abstract visualization of small luminous geometric data points arranged in a loose three-dimensional cloud, with a restrained palette of white, cyan and amber. Consistent point style and scale, no text or numbers.",
+        "aspect_ratio": "16:9"
+      },
+      "required": true
+    },
+    {
+      "asset_id": "network",
+      "creation": {
+        "method": "generate",
+        "prompt": "A simple three-layer artificial neural network visualization with a small input layer, a wider middle layer and an output layer, connected by thin luminous lines. Dark neutral background, consistent node sizes and colors, no labels or text.",
+        "aspect_ratio": "16:9"
+      },
+      "required": true
+    }
+  ],
   "jobs": [
     {
-      "prompt": "A slightly zoomed-out, wide shot of a perfectly smooth, matte black board. In the left-center of the dark frame, a crisp, glowing white number '1' magically draws itself. Directly below the '1', a single, solid white circle appears. High contrast, minimalist educational style, flat 2D render. Camera control: Completely static, locked-off wide shot to maintain a perfectly stable canvas.",
+      "prompt": "A dark neutral visualization space. A cloud of small geometric data points appears in three-dimensional depth, slowly drifting into an organized field. Camera makes a gentle forward move; restrained scientific aesthetic, no text or numbers. End with the data cloud centered and stable.",
       "duration_seconds": 5,
       "duration": "5 Seconds (121 frames - Long)",
-      "chain_from_previous": false
+      "chain_from_previous": false,
+      "job_id": "14_ai_visualization_scene_01",
+      "reference_asset_ids": [
+        "data_object"
+      ]
     },
     {
-      "prompt": "On the same matte black board, a sharp, glowing white plus sign '+' cleanly draws itself to the right of the number '1'. The previous number and white circle remain perfectly preserved, stable, and legible without any distortion. Pure black background. Camera control: Completely static, locked-off wide shot. Do not move the camera, preserving exact spatial memory.",
+      "prompt": "Continue from the centered data cloud. The points begin separating into several visible clusters based on proximity, with smooth gradual motion and no sudden rearrangement. Camera remains steady while the clusters become distinct. End with three clear groups suspended in the same space.",
       "duration_seconds": 5,
       "duration": "5 Seconds (121 frames - Long)",
-      "chain_from_previous": true
+      "chain_from_previous": true,
+      "job_id": "14_ai_visualization_scene_02",
+      "reference_asset_ids": [
+        "data_object"
+      ]
     },
     {
-      "prompt": "To the right of the plus sign, a crisp white number '2' draws itself. Directly below the '2', two solid white circles appear side-by-side. The rest of the equation to the left remains perfectly intact and sharp against the dark background. Minimalist flat design. Camera control: Completely static, locked-off wide shot. Zero camera movement.",
+      "prompt": "Hard cut to the three-layer neural network visualization in the same dark neutral style. A small pulse of light travels from the input nodes through the middle layer toward the output nodes. Camera slowly pushes in; preserve node layout and line structure. End with the output node glowing softly.",
       "duration_seconds": 5,
       "duration": "5 Seconds (121 frames - Long)",
-      "chain_from_previous": true
+      "chain_from_previous": false,
+      "job_id": "14_ai_visualization_scene_03",
+      "reference_asset_ids": [
+        "network"
+      ]
     },
     {
-      "prompt": "To the right of the number '2', a glowing white equals sign '=' appears. Immediately next to it, the number '3' smoothly draws itself in crisp white lines. The entire sequence '1 + 2 = 3' is now visible across the center of the black board. Camera control: Completely static, locked-off wide shot to prevent the text from morphing or shifting.",
+      "prompt": "Continue from the glowing output node. The camera eases backward to reveal the full network as a second pulse travels through a different path. A few connection lines brighten in sequence, suggesting learned weighting without changing the network's structure. End with the full network evenly illuminated.",
       "duration_seconds": 5,
       "duration": "5 Seconds (121 frames - Long)",
-      "chain_from_previous": true
+      "chain_from_previous": true,
+      "job_id": "14_ai_visualization_scene_04",
+      "reference_asset_ids": [
+        "network"
+      ]
     },
     {
-      "prompt": "Directly below the newly drawn number '3', three solid white circles sequentially pop into existence in a neat horizontal row. The full visual math problem is complete and perfectly legible in bright white against the pure black board. Camera control: A very slow, smooth, minimal dolly-in (zoom in) perfectly centered on the finished equation to emphasize the final answer.",
+      "prompt": "Hard cut to a combined abstract visualization: the data clusters sit to the left and the neural network to the right, connected by a stream of small light points. The camera slowly arcs around the composition to reveal depth. No labels, numbers or claims of literal biological processes. End on a clean balanced wide frame.",
       "duration_seconds": 5,
       "duration": "5 Seconds (121 frames - Long)",
-      "chain_from_previous": true
+      "chain_from_previous": false,
+      "job_id": "14_ai_visualization_scene_05",
+      "reference_asset_ids": [
+        "data_object",
+        "network"
+      ]
     }
   ]
 }

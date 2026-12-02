@@ -1,0 +1,87 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "city",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A historically inspired ancient river-city environment: mudbrick buildings, broad stepped riverbank, reed boats, distant temple platform, dusty ochre palette and hazy morning light. Consistent architecture and geography, no modern objects or readable writing.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "boat",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A small ancient wooden reed-and-plank cargo boat with a woven canopy, simple sail and two oars. Consistent shape, weathered natural materials, no modern fittings.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "04_ancient_civilization_documentary_scene_01",
+      "prompt": "Wide aerial establishing view of the ancient river city at dawn. The river curves past dense mudbrick buildings and a distant temple platform; small boats move slowly on the water. Camera glides forward gently, revealing the scale of the settlement. End descending toward the riverbank where the cargo boat approaches.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city",
+        "boat"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "04_ancient_civilization_documentary_scene_02",
+      "prompt": "Continue from the same descending view as the cargo boat approaches the riverbank. The boat glides forward at a steady pace; workers wait near the water's edge. Preserve river direction, city skyline and morning light. End with the boat nearly alongside the bank, its bow pointing toward the landing.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "city",
+        "boat"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "04_ancient_civilization_documentary_scene_03",
+      "prompt": "Continue from the boat at the landing. Two workers secure it with a rope and begin unloading woven baskets. Camera tracks slowly along the boat's side; actions are deliberate and physically plausible. Keep the city architecture consistent. End with one basket being lifted from the boat toward the market path.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "city",
+        "boat"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "04_ancient_civilization_documentary_scene_04",
+      "prompt": "Hard cut to the city's market square later in the morning. Merchants arrange pottery, grain baskets and woven textiles beneath simple awnings; people move through the space naturally. Camera makes a slow lateral tracking move. Historically inspired material culture, no modern objects or readable text. End with the temple platform visible beyond the market crowd.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "04_ancient_civilization_documentary_scene_05",
+      "prompt": "Hard cut to a high, wide view of the same city in late afternoon. Long shadows cross the rooftops; the river reflects warm light and boats move slowly homeward. The camera rises gently to reveal the settlement and surrounding fields. End on a calm panoramic view.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

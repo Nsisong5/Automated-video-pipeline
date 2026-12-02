@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "presenter",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent fictional technology presenter: a 30-year-old Black man with close-cropped hair, neat short beard, charcoal crew-neck shirt and calm, articulate expression. Neutral professional appearance, full upper-body reference, front three-quarter view, realistic documentary-video style.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "studio",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A compact modern technology explainer studio: dark slate wall, warm practical lamp on one side, a large vertical monitor on the other, subtle teal accent lighting, desk with a closed laptop. Fixed layout and palette, no readable text.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "01_technology_presenter_scene_01",
+      "prompt": "A medium-wide, eye-level shot of the presenter standing in the established studio, facing camera. He introduces an idea with restrained hand gestures; the monitor glows softly behind him. Camera remains locked. End with him turning his attention toward the monitor and raising one hand toward it, holding that pose for the final half-second.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "01_technology_presenter_scene_02",
+      "prompt": "Continue from the exact final pose: the presenter is still beside the monitor with one hand raised. The camera makes a slow, controlled push-in as he gestures toward a clean abstract interface of glowing nodes and connected lines on the screen. No legible words or numbers. End with his hand hovering beside one bright node, holding the composition steady.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "01_technology_presenter_scene_03",
+      "prompt": "Continue from the same close composition and hovering hand. The presenter taps the bright node; a simple three-dimensional network visualization expands outward on the monitor. Keep the presenter and studio layout consistent; the animation is smooth and physically coherent. End with the network filling most of the monitor while his hand remains near its lower edge.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "01_technology_presenter_scene_04",
+      "prompt": "Hard cut to a new visual: macro close-up of a small edge-computing device on a clean workbench, with ventilation slots and a subtle status light. A hand places the device beside a compact sensor; the camera slides laterally at a measured pace. No brand marks or text. End with the device and sensor side by side, status light steady.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "01_technology_presenter_scene_05",
+      "prompt": "Hard cut back to the established studio, medium shot. The presenter stands beside the monitor, now showing the same abstract network motif in the background. He concludes with a confident, measured gesture toward camera. Stable framing, natural facial movement, no lip-sync-dependent dialogue or readable text. End on a composed, still presenter.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

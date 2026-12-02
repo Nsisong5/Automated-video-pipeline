@@ -1,0 +1,79 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "beans",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent batch of medium-roast coffee beans: oval dark-brown beans with a visible center crease, natural variation in size and a subtle oily sheen. Realistic close-up texture.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "sack",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A large natural jute coffee sack with folded open top, coarse woven fibers and a simple unmarked surface. Consistent shape and material, no logos or writing.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "13_business_documentary_scene_01",
+      "prompt": "Wide documentary shot inside a small coffee farm at early morning. Workers carefully pick ripe red coffee cherries from leafy branches and place them into baskets. Natural light, observational camera, respectful realistic activity. End with a basket of ripe cherries being carried toward a sorting table.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "13_business_documentary_scene_02",
+      "prompt": "Hard cut to a farm sorting table. Red coffee cherries are spread across a simple surface while hands remove leaves and damaged fruit. Camera tracks slowly across the table; tactile realistic detail. End with a hand lifting a small handful of sorted cherries.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "13_business_documentary_scene_03",
+      "prompt": "Hard cut to a drying patio. Coffee beans are spread in a thin even layer across raised drying beds; a worker gently turns them with a wooden rake. Warm daylight and slow lateral camera move. End with the rake resting beside the evenly spread beans.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "13_business_documentary_scene_04",
+      "prompt": "Hard cut to a small roasting workspace. The consistent medium-roast beans tumble inside a rotating roasting drum, then are poured into a cooling tray. Rich but natural color, realistic machinery, no logos or readable labels. End with beans settling across the cooling tray.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "beans"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "13_business_documentary_scene_05",
+      "prompt": "Hard cut to a packing table. The same medium-roast beans are poured into the open unmarked jute sack, which is folded and placed beside several similar sacks ready for transport. Documentary realism, no brand labels or text. End on the filled sack in a stable frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "beans",
+        "sack"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

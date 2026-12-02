@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "presenter",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent fictional psychology educator: a 29-year-old East Asian woman with a chin-length dark bob, muted green blouse and thoughtful, reassuring expression. Full upper-body reference, natural realistic appearance.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "studio",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A quiet psychology explainer studio with a muted sage wall, a small bookshelf, a floor lamp and a simple screen showing abstract shapes. Soft, even lighting, consistent arrangement, no readable text.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "03_psychology_presenter_scene_01",
+      "prompt": "Medium shot of the educator in the established studio. She faces camera and uses a small, deliberate hand gesture while explaining attention. Camera is locked and framing is calm. End as she glances toward the screen and lifts one finger slightly, as if introducing a visual example.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "03_psychology_presenter_scene_02",
+      "prompt": "Continue from her exact glance and raised-finger pose. The screen displays a single bright circle among several dim circles. The educator points gently toward it. The camera slowly pushes in; no text. End with the bright circle centered and her finger visible at the edge of frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "03_psychology_presenter_scene_03",
+      "prompt": "Continue from the same composition. The bright circle begins moving slowly between the dim circles; the educator's eyes track it naturally. Keep movement subtle and coherent, with no sudden camera changes. End as the circle pauses near the center and her gaze settles on it.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "03_psychology_presenter_scene_04",
+      "prompt": "Hard cut to an everyday desk scene: a student sits with an open notebook while a phone lights up beside it. The student briefly shifts attention from the notebook toward the phone. Natural window light, medium over-shoulder framing, realistic movement, no legible screen content. End with the notebook and phone both visible in a balanced frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "03_psychology_presenter_scene_05",
+      "prompt": "Hard cut back to the established studio, medium shot. The educator faces camera and makes a gentle closing gesture; the screen behind her shows the bright circle resting calmly among the dim circles. Warm, measured delivery, stable camera, natural expression. End on a still, thoughtful composition.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

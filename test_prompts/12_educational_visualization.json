@@ -1,0 +1,88 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "filter",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A transparent educational cutaway model of a household gravity water filter: upper reservoir, visible layered gravel, coarse sand, fine sand and activated carbon, lower collection chamber and a small outlet tap. Clean accurate geometry, neutral studio background, no labels or text.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "water",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A clear, gently moving stream of slightly cloudy water with a few visible suspended particles. Realistic fluid appearance, consistent color and particle scale.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "12_educational_visualization_scene_01",
+      "prompt": "Wide clean educational studio shot of the transparent gravity water filter model on a neutral light background. The camera slowly pushes toward the upper reservoir as slightly cloudy water is poured in. Keep the model geometry fixed and all layers clearly separated. End with the water surface visible in the upper chamber.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "filter",
+        "water"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "12_educational_visualization_scene_02",
+      "prompt": "Continue from the water surface in the upper chamber. The camera moves down slightly as water begins passing through the visible gravel layer; larger suspended particles remain above while water moves downward. Show a plausible slow flow, no labels or text. End with water entering the coarse sand layer.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "filter",
+        "water"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "12_educational_visualization_scene_03",
+      "prompt": "Continue from water entering the coarse sand. The camera tracks down through the fine sand and activated carbon layers as water continues moving through them. Suspended particles become less visible gradually; maintain the exact layer order and filter geometry. End with water reaching the lower collection chamber.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "filter",
+        "water"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "12_educational_visualization_scene_04",
+      "prompt": "Hard cut to a macro educational visualization of the activated carbon layer. Show a few small suspended particles moving near the porous carbon surface and some remaining on it, using a restrained scientific visualization rather than magical effects. Neutral background, no labels or text. End with the porous surface in sharp focus.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "filter"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "12_educational_visualization_scene_05",
+      "prompt": "Hard cut back to the full transparent filter model. Clearer water collects in the lower chamber and flows gently from the outlet tap into a clean glass. Stable camera, consistent geometry and realistic fluid movement. Do not imply that this model makes unsafe water automatically safe to drink. End with the filter and filled glass in one clear frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "filter",
+        "water"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

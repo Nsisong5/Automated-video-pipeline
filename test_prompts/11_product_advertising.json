@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "headphones",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A premium pair of over-ear wireless headphones: matte midnight-blue ear cups, brushed aluminium hinges, soft charcoal ear cushions and a minimal headband. Distinctive consistent silhouette and materials, no logos, no text, no visible brand.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "case",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A compact oval hard-shell carrying case in matching midnight-blue fabric with a subtle zipper seam. Consistent proportions and material, no logo or text.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "11_product_advertising_scene_01",
+      "prompt": "Premium studio product shot of the midnight-blue headphones resting on a dark stone plinth against a softly lit charcoal background. Camera slowly arcs from front three-quarter to side profile, emphasizing the matte finish and aluminium hinges. End with the headphones in a clean side profile.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "headphones"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "11_product_advertising_scene_02",
+      "prompt": "Continue from the same side-profile composition. A narrow strip of soft light travels across the ear cup and headband, revealing material texture without changing the product design. Camera pushes in slightly toward the hinge. End with the hinge and ear cushion filling the frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "headphones"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "11_product_advertising_scene_03",
+      "prompt": "Continue from the close hinge detail. The camera slowly pulls back as the headphones rotate gently to a front three-quarter view. Keep exact proportions, cup shape and color; no floating parts or morphing. End with the headphones centered in a balanced hero composition.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "headphones"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "11_product_advertising_scene_04",
+      "prompt": "Hard cut to a bright travel setting: the matching carrying case rests on a clean wooden table beside a closed notebook and a window with soft daylight. A hand opens the case to reveal the headphones neatly inside. Realistic hand interaction, no branding or text. End with the open case and headphones visible.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "headphones",
+        "case"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "11_product_advertising_scene_05",
+      "prompt": "Hard cut to a final premium hero shot: headphones and carrying case arranged together on a minimal plinth, soft gradient background, subtle reflections and controlled studio lighting. Camera makes a slow, elegant push-in. Preserve all product details and avoid text, logos or extra accessories. End on a still product composition.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "headphones",
+        "case"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

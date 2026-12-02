@@ -5,4 +5,4 @@
 - Architecture Tests: Passed (`tests/architecture/test_boundaries.py`).
 - Integration & Orchestration Tests: Passed (`tests/application/test_orchestration.py`, `tests/application/test_use_cases.py`).
 - Persistence Tests: Passed (`tests/infrastructure/persistence/test_production_repository.py`, `tests/infrastructure/persistence/test_job_repository.py`).
-- Full Regression Suite: 57/57 tests passed successfully.
+- Full Regression Suite: 59/59 tests passed successfully (including new Kaggle compute adapter reference assets test).

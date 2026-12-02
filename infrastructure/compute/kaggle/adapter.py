@@ -60,7 +60,7 @@ class KaggleComputeAdapter:
                 logger.info(f"[job_id={job_id}] KaggleComputeAdapter: Staged start frame {filename} to {target_path}")
 
         try:
-            notebook_control.push_job_request(username, workload.jobs)
+            notebook_control.push_job_request(username, workload)
             notebook_control.start_notebook(username)
             logger.info(f"[job_id={job_id}] KaggleComputeAdapter: Submission successful")
         except Exception:

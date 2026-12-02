@@ -1,0 +1,89 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "robot",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A small friendly animated helper robot, knee-high, rounded white enamel body, soft teal face screen with two simple glowing eyes, short articulated arms, two compact feet and a tiny amber chest light. Consistent proportions and design, appealing original 3D family-animation style.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "seedling",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A tiny green seedling with two fresh leaves growing from a small patch of dark soil in a cracked ceramic pot. Consistent plant shape and pot, stylized but botanically plausible.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "09_animated_character_story_scene_01",
+      "prompt": "A small friendly robot walks through a quiet, sunlit greenhouse with empty plant pots and scattered gardening tools. The camera follows at the robot's height. The robot notices a tiny seedling in a cracked pot on a low bench and stops beside it. End with the robot leaning forward to inspect the seedling.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "robot",
+        "seedling"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "09_animated_character_story_scene_02",
+      "prompt": "Continue from the robot leaning toward the seedling. It gently tilts its head and extends one careful finger toward the soil without touching the leaves. Keep the robot's exact design and the seedling's shape consistent. End with the robot holding its hand above the dry soil.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "robot",
+        "seedling"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "09_animated_character_story_scene_03",
+      "prompt": "Continue from the hovering hand. The robot uses a small watering can to pour a modest stream of water into the soil; the seedling's leaves move slightly from the nearby motion. Gentle character animation, no sudden growth or magical transformation. End as the robot sets the watering can down beside the pot.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "robot",
+        "seedling"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "09_animated_character_story_scene_04",
+      "prompt": "Hard cut to a close-up of the same seedling later in warm afternoon light. A few droplets remain on the leaves; the plant stands upright in moist soil. The robot is softly visible in the background, watching. Slow camera push-in, no exaggerated growth. End with the leaves gently moving in a light breeze.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "robot",
+        "seedling"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "09_animated_character_story_scene_05",
+      "prompt": "Hard cut to a medium-wide greenhouse shot. The robot carefully places the pot near a sunny window among several other healthy plants. It steps back and gives a small satisfied wave. Maintain the original robot design and seedling identity; warm, gentle animated storytelling. End on the robot and plant sharing the frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "robot",
+        "seedling"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

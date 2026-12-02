@@ -1,0 +1,88 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "city",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A coherent near-future sustainable city with mid-rise timber-and-glass buildings, rooftop gardens, solar canopies, elevated pedestrian paths, planted balconies and an electric tram corridor. Plausible architecture, human-scale streets, soft blue-green palette, no flying cars or readable signage.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "tram",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A modern compact electric light-rail tram with a rounded white body, dark panoramic windows and a thin teal accent line. Consistent vehicle design, no logos or readable text.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "07_future_city_documentary_scene_01",
+      "prompt": "High wide aerial establishing shot of the sustainable city at dawn. Rooftop gardens, solar canopies and tree-lined streets are visible as warm sunlight reaches the buildings. Camera glides forward slowly toward the central tram corridor. End with the electric tram entering the lower-right portion of frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city",
+        "tram"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "07_future_city_documentary_scene_02",
+      "prompt": "Continue from the tram entering frame. The camera descends and tracks alongside it as it moves smoothly through the green corridor. Pedestrians walk on elevated paths and cyclists move at a safe, steady pace. Preserve building geometry and tram design. End with the tram approaching a glass station platform.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "city",
+        "tram"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "07_future_city_documentary_scene_03",
+      "prompt": "Continue as the tram reaches the station and slows to a stop. A few passengers step onto the platform while others board; doors open and close smoothly. Camera holds a stable medium-wide view. End with the tram doors closed and the vehicle poised to depart.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "city",
+        "tram"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "07_future_city_documentary_scene_04",
+      "prompt": "Hard cut to a rooftop garden elsewhere in the same city. A maintenance worker checks a row of plants beside solar panels; the skyline remains consistent in the background. Slow lateral camera move, natural daylight, plausible details. End with the worker looking out over the city.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "07_future_city_documentary_scene_05",
+      "prompt": "Hard cut to a high aerial view at sunset. The same city glows with warm window lights; the tram corridor forms a clear line through the urban landscape and rooftop greenery remains visible. Camera rises slowly to reveal the full district. End on a composed panoramic city view.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "city",
+        "tram"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

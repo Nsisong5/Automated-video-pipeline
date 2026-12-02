@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "presenter",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent fictional business presenter: a 32-year-old Black woman with shoulder-length natural hair, navy blazer over a simple cream top, composed and approachable expression. Full upper-body reference, realistic studio interview style.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "studio",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A restrained business explainer set with a light warm-grey wall, wooden desk, one potted plant, notebook and a large display showing abstract charts without readable labels. Fixed layout, soft daylight.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "02_business_presenter_scene_01",
+      "prompt": "Medium shot in the established business studio. The presenter faces camera and explains a business problem using calm, precise hand gestures. The display behind her shows a simple abstract downward-trending line. End as she turns slightly toward the display and extends an open hand toward the graph.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "02_business_presenter_scene_02",
+      "prompt": "Continue from the exact pose and framing. The presenter traces the downward line in the air while the abstract graph gently animates. Camera slowly pushes closer; preserve her clothing, face and studio layout. No readable labels or numbers. End with her fingertip aligned beside the lowest point of the graph.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "02_business_presenter_scene_03",
+      "prompt": "Continue from the same close framing. The graph transitions into three simple abstract customer icons moving away from a storefront icon. The presenter lowers her hand and looks toward the icons. Smooth graphic motion, no text. End with the storefront centered on the display and the presenter looking at it.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "02_business_presenter_scene_04",
+      "prompt": "Hard cut to a realistic small retail shop interior. A shop owner stands behind the counter while two customers pass the entrance without stopping. Natural daylight, observational documentary camera, believable human movement. Do not include readable signage or brand logos. End with the shop owner looking toward the quiet entrance.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "02_business_presenter_scene_05",
+      "prompt": "Hard cut back to the business studio, medium-wide. The presenter faces camera again; the display now shows a simple upward path made of three glowing steps, without text. She gestures toward the rising path and finishes with a calm, optimistic expression. End in a steady composed frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "presenter",
+        "studio"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

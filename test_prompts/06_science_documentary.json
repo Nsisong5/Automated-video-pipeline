@@ -1,0 +1,86 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "storm",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A large, realistic cumulonimbus thunderstorm cloud system over a flat rural landscape, towering cauliflower-shaped cloud tops, dark rain shaft, distant horizon and natural atmospheric lighting. No fantasy colors or impossible structures.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "landscape",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A broad flat grassland with a distant tree line, open sky and a small weather observation station near the horizon. Consistent geography, realistic scale.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "06_science_documentary_scene_01",
+      "prompt": "Wide time-lapse-style establishing shot of a calm rural horizon as a towering cumulonimbus cloud builds in the distance. The camera is locked on a tripod; cloud growth is gradual and physically plausible. End as the cloud's dark underside begins to spread across the upper frame.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "storm",
+        "landscape"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "06_science_documentary_scene_02",
+      "prompt": "Continue from the cloud's dark underside spreading across the frame. The camera remains locked while the rain shaft becomes more defined beneath the cloud and distant grass begins to bend in the strengthening wind. Preserve the same horizon and cloud structure. End as the first visible rain reaches the far field.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "storm",
+        "landscape"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "06_science_documentary_scene_03",
+      "prompt": "Continue from the first rain reaching the field. Rain intensifies in the distance, forming a visible grey curtain; a brief natural lightning flash illuminates the cloud interior without showing damage. Fixed wide camera, realistic weather behavior. End with the rain curtain crossing most of the distant field.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "storm",
+        "landscape"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "06_science_documentary_scene_04",
+      "prompt": "Hard cut to a close scientific visualization: a clean, realistic cutaway-style view of a thundercloud showing rising warm moist air, descending cool air and precipitation particles. Smooth, restrained motion, neutral scientific presentation, no labels or text. End with the circulation pattern clearly visible.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "06_science_documentary_scene_05",
+      "prompt": "Hard cut back to the original rural landscape after the storm has moved away. The cloud recedes toward the horizon, wet grass glistens and the observation station stands unchanged. Locked tripod composition, calm post-storm light. End on a stable wide view of the clearing sky.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "storm",
+        "landscape"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "elephants",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A consistent small family of African elephants: one large adult female with a slightly notched left ear, a second adult female, and one young calf with a rounded forehead and shorter trunk. Natural grey skin, realistic anatomy and proportions; maintain individual identity across shots.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "waterhole",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A shallow African savanna waterhole with a curved muddy shoreline, scattered reeds, a flat-topped acacia in the background and dry golden grassland. Late-afternoon light, consistent geography.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "05_wildlife_documentary_scene_01",
+      "prompt": "Wide wildlife-documentary establishing shot of the waterhole in late-afternoon light. The elephant family emerges slowly from the golden grass in the middle distance, moving toward the near shoreline. Long-lens observational framing, subtle camera movement, realistic animal gait. End as the family reaches the water's edge.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "elephants",
+        "waterhole"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "05_wildlife_documentary_scene_02",
+      "prompt": "Continue from the same position at the shoreline. The adult female lowers her trunk toward the water while the calf stands close beside her. The second adult remains just behind them. Keep each elephant's identity and positions coherent. End with the calf lowering its trunk toward the shallow water beside the adult.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "elephants",
+        "waterhole"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "05_wildlife_documentary_scene_03",
+      "prompt": "Continue from the calf lowering its trunk. The calf drinks, then gently splashes the surface once; the adult female remains calm beside it. Camera holds a medium wildlife shot with natural movement and no exaggerated behavior. End with small ripples spreading across the water in the foreground.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "elephants",
+        "waterhole"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "05_wildlife_documentary_scene_04",
+      "prompt": "Hard cut to a low, close view of the waterhole surface and muddy bank. Ripples spread and reflect the elephants' legs; reeds move lightly in the breeze. The camera slowly tilts up enough to reveal the family drinking in soft focus behind the foreground water. End with the adult female's legs and the calf visible together.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "elephants",
+        "waterhole"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "05_wildlife_documentary_scene_05",
+      "prompt": "Hard cut to a wide silhouette view as the elephant family leaves the waterhole and walks back toward the grassland. The sun is low, warm light outlines their bodies, and dust rises softly beneath their feet. Patient documentary framing, anatomically accurate movement. End with the family moving into the golden grass.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "elephants",
+        "waterhole"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}

@@ -10,3 +10,4 @@
   - Generation adapter Section 3.2 payload & golden test (`test_golden_appendix_a`).
   - API boundary validation & contract tests.
   - Full test suite execution: **58/58 tests passed successfully**.
+- 2026-11-10: Fixed `cin.md` bug where `KaggleComputeAdapter.submit` was passing `workload.jobs` instead of the full `ComputeWorkload` object, causing `reference_assets` to be stripped. Added regression unit test; **59/59 tests passed successfully**.

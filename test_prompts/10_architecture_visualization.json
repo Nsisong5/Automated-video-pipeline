@@ -1,0 +1,89 @@
+{
+  "reference_assets": [
+    {
+      "asset_id": "house",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "A contemporary single-storey courtyard house with a rectangular footprint, central planted courtyard, pale limestone walls, dark timber screens, flat roof and floor-to-ceiling glazing. Fixed architectural geometry and proportions, no changes to window or door placement.",
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "asset_id": "courtyard",
+      "required": true,
+      "creation": {
+        "method": "generate",
+        "prompt": "The central courtyard of the same house: one small olive tree, low grasses, pale stone paving, narrow reflecting pool and timber-framed glazing on all sides. Consistent layout and materials.",
+        "aspect_ratio": "16:9"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "10_architecture_visualization_scene_01",
+      "prompt": "Wide exterior architectural visualization of the completed courtyard house in soft morning light. Camera makes a slow, level dolly toward the main entrance, revealing limestone walls, timber screens and the planted courtyard through the glazing. Preserve exact geometry. End aligned with the entrance threshold.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "house",
+        "courtyard"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4201
+    },
+    {
+      "job_id": "10_architecture_visualization_scene_02",
+      "prompt": "Continue from the same entrance-aligned camera position. The camera glides through the entrance into the central courtyard, revealing the olive tree, paving and reflecting pool. Maintain consistent scale, material palette and spatial layout. End with the olive tree centered and the reflecting pool visible in the foreground.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "house",
+        "courtyard"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4202
+    },
+    {
+      "job_id": "10_architecture_visualization_scene_03",
+      "prompt": "Continue from the courtyard composition. The camera makes a slow quarter-orbit around the olive tree, showing how the surrounding rooms open onto the courtyard. Natural reflections and soft shadows, no geometry morphing. End facing the timber-screened living area across the pool.",
+      "duration_seconds": 5,
+      "chain_from_previous": true,
+      "reference_asset_ids": [
+        "house",
+        "courtyard"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4203
+    },
+    {
+      "job_id": "10_architecture_visualization_scene_04",
+      "prompt": "Hard cut to a high oblique architectural view of the same house and roof. The camera slowly rises to reveal the rectangular plan, central open courtyard and flat roof arrangement. Keep the building dimensions and courtyard location unchanged. End with the full roof plan clearly visible.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "house",
+        "courtyard"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4204
+    },
+    {
+      "job_id": "10_architecture_visualization_scene_05",
+      "prompt": "Hard cut to a blue-hour exterior hero shot of the completed house. Warm interior light glows through the glazing, the courtyard tree is visible, and the reflecting pool catches subtle reflections. Static camera with a very slow push-in; preserve all architectural details. End on a polished, stable composition.",
+      "duration_seconds": 5,
+      "chain_from_previous": false,
+      "reference_asset_ids": [
+        "house",
+        "courtyard"
+      ],
+      "aspect_ratio": "16:9 Landscape",
+      "resolution": "Fast Preview (384p - ~1-2 min)",
+      "seed": 4205
+    }
+  ]
+}
